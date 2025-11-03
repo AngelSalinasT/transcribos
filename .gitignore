@@ -1,0 +1,28 @@
+# Build artefacts
+build/
+.build-app/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+compile_commands.json
+
+# Modelos y binarios grandes
+models/
+*.bin
+*.pt
+*.gguf
+
+# Salidas de transcripción y datos sensibles
+transcripciones/*
+!transcripciones/README.md
+
+# Logs y temporales
+*.log
+*.tmp
+*.cache
+
+# Herramientas / editor
+.DS_Store
+.vscode/
+.idea/
